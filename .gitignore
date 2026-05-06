@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+*.slxc
+
+# Logs
+*.log
+
+# Large datasets / recordings (regenerate or fetch from source)
+*.bag
+*.db3
+*.npz
+# Large CSV data (small CSVs ok via override)
+**/5h_imu_data.csv
+**/15m_imu_data.csv
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/

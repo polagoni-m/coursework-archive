@@ -1,0 +1,20 @@
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.1016.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 4 baseline
+
+
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0164.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 4 histogram
+
+
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0274.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 4 multi
+
+
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0535.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 4 texture
+
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0893.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 4 resnet
+
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0343.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 6 custom
+
+
+
+ "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0088.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 10 faces
+
+"C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus\pic.0948.jpg" "C:\Users\mayan\source\repos\Project2\Project2\olympus\olympus" 10 gui

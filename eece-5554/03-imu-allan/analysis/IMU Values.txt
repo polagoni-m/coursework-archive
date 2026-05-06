@@ -1,0 +1,66 @@
+  Columns 1 through 5
+
+    {'timestamp_sec'}    {'timestamp_nanosec'}    {'orientation_x'}    {'orientation_y'}    {'orientation_z'}
+
+  Columns 6 through 10
+
+    {'orientation_w'}    {'angular_velocit…'}    {'angular_velocit…'}    {'angular_velocit…'}    {'linear_accelera…'}
+
+  Columns 11 through 15
+
+    {'linear_accelera…'}    {'linear_accelera…'}    {'magnetic_field_x'}    {'magnetic_field_y'}    {'magnetic_field_z'}
+
+  Columns 16 through 18
+
+    {'roll'}    {'pitch'}    {'yaw'}
+
+Orientation Output Error (Yaw, Pitch, Roll) Stats
+--------------------------------------
+MeanX: -0.474385
+StdX : 0.123751
+--------------------------------------
+MeanY: 0.066788
+StdY : 0.015056
+--------------------------------------
+MeanZ: -0.099044
+StdZ : 0.103546
+--------------------------------------
+
+
+Gyro Readings Error (Angular Velocity) Stats
+--------------------------------------
+MeanX: -0.038145
+StdX : 0.014902
+--------------------------------------
+MeanY: 0.005918
+StdY : 0.057529
+--------------------------------------
+MeanZ: -0.123253
+StdZ : 3.346688
+--------------------------------------
+
+
+Accelerometer Readings Error Stats
+--------------------------------------
+MeanX: 0.003724
+StdX : 0.420324
+--------------------------------------
+MeanY: -0.002982
+StdY : 0.003648
+--------------------------------------
+MeanZ: 0.002913
+StdZ : 0.003820
+--------------------------------------
+
+
+Magnetic Field Readings Error Stats
+--------------------------------------
+MeanX: 0.000000
+StdX : 0.000001
+--------------------------------------
+MeanY: -0.000000
+StdY : 0.000005
+--------------------------------------
+MeanZ: -0.000000
+StdZ : 0.000002
+--------------------------------------
