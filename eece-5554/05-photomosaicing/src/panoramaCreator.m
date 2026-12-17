@@ -1,7 +1,8 @@
 function panoramaCreator()
+    dataRoot = fullfile(fileparts(mfilename('fullpath')), '..', 'data'); % folder with the input images (edit to point at your data)
 
     % Specify the path to the image directory directly
-    datasetPath = 'C:\Users\mayan\Desktop\ImageStitching\data5\*.jpg'; 
+    datasetPath = fullfile(dataRoot, 'data5', '*.jpg'); 
 
     % Load in our images  
     buildingScene = imageDatastore(datasetPath); 

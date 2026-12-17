@@ -1,8 +1,9 @@
 % EECE 5554 Lab 3 IMU, 5 Hour Test
 % Reading IMU data from CSV file
+dataRoot = fullfile(fileparts(mfilename('fullpath')), '..', 'data'); % folder with the input CSV (edit to point at your data)
 
 % Specify the path to the CSV file
-csvPath = 'C:\Users\mayan\Desktop\imu.csv'; % Update with the actual path to your CSV file
+csvPath = fullfile(dataRoot, 'imu.csv'); % Update with the actual path to your CSV file
 
 % Check if the CSV file exists
 if exist(csvPath, 'file') ~= 2

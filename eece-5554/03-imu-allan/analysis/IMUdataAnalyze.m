@@ -9,9 +9,10 @@ error not Allan Variance.
 %}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 clc; clear; close all;
+dataRoot = fullfile(fileparts(mfilename('fullpath')), '..', 'data'); % folder with the input CSV (edit to point at your data)
 
 % Open data saved in CSV file
-csv_file_path = 'C:\Users\mayan\Desktop\src\LAB3\5m_imu_data.csv';
+csv_file_path = fullfile(dataRoot, '5m_imu_data.csv');
 imu_data_table = readtable(csv_file_path);
 
 % Check the columns in the table for reference
